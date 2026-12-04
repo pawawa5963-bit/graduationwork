@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@plugin "daisyui";
+
+@theme {
+  --color-main: #00de94;
+  --color-accent: #00aeff;
+}
