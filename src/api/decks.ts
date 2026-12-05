@@ -45,7 +45,6 @@ export async function addCardToDeck(props: AddCardToDeckInput) {
   const version = props.version ?? props.card.collector_number ?? '';
   const manaCost =
     props.card.mana_cost ?? props.card.card_faces?.[0]?.mana_cost ?? null;
-  // 同じデッキ内で同一カード・同一board・同一finishが既にあるか確認
   console.log('addCardToDeck input:', {
     cardId: props.card.id,
     cardName: props.card.name,

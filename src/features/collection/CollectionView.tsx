@@ -111,6 +111,7 @@ const CollectionView = () => {
       </main>
       {addCard && (
         <CardAddModal
+          variant="collection"
           onClose={() => setaddCard(false)}
           onSaved={() => {
             handleCollectionSaved();
